@@ -1,5 +1,7 @@
 # mrxi-identifiability
 
+[![Scientific CI](https://github.com/AdebanjiAdelowo/mrxi-identifiability/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AdebanjiAdelowo/mrxi-identifiability/actions/workflows/ci.yml)
+
 A simulation study of what a multi-coil magnetorelaxometry imaging (MRXI) setup can
 and cannot resolve. It covers:
 
