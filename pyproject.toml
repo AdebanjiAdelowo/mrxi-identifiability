@@ -1,0 +1,29 @@
+[project]
+name = "mrxi-identifiability"
+version = "0.1.0"
+description = "Simulation study of identifiability in multi-coil magnetorelaxometry imaging (MRXI): singular-value spectra, NNLS-Tikhonov reconstruction and a two-environment bilinear extension."
+authors = [
+    { name = "Adebanji Adelowo" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.16,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "mrxi_id"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

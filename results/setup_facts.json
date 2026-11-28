@@ -1,0 +1,19 @@
+{
+  "chi_r": 1066.6666666666667,
+  "turns_per_coil": 28,
+  "coil_radius_m": 0.01,
+  "max_coil_field_per_voxel_T": {
+    "min": 6.4291463372311975e-06,
+    "median": 4.28837855765473e-05,
+    "max": 0.00033491424639320484
+  },
+  "langevin_xi_max": 0.16818303592728936,
+  "cube_peak_amplitude_T": 1.961063792064667e-09,
+  "sensor_plane_z_m": 0.08460000000000001,
+  "rel_model_mismatch_point_vs_q4": 0.09492485816327373,
+  "rel_model_mismatch_q3_vs_q4": 0.00589876830813773,
+  "model_error_rms_per_channel_T": {
+    "point": 2.0240130527625693e-12,
+    "q3": 8.573713033703752e-14
+  }
+}

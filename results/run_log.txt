@@ -1,0 +1,66 @@
+setup facts
+spectra
+reconstruction
+  budget nc=4 ns=9 q=1: mass 0.650 loc 20.46 mm (15s)
+  budget nc=4 ns=9 q=3: mass 0.698 loc 20.61 mm (20s)
+  budget nc=4 ns=16 q=1: mass 0.453 loc 18.26 mm (17s)
+  budget nc=4 ns=16 q=3: mass 0.940 loc 22.70 mm (16s)
+  budget nc=4 ns=36 q=1: mass 0.489 loc 17.65 mm (17s)
+  budget nc=4 ns=36 q=3: mass 0.520 loc 17.66 mm (18s)
+  budget nc=4 ns=64 q=1: mass 0.442 loc 13.32 mm (15s)
+  budget nc=4 ns=64 q=3: mass 0.580 loc 15.07 mm (16s)
+  budget nc=4 ns=128 q=1: mass 0.350 loc 12.05 mm (14s)
+  budget nc=4 ns=128 q=3: mass 0.450 loc 12.23 mm (15s)
+  budget nc=8 ns=9 q=1: mass 1.014 loc 17.40 mm (21s)
+  budget nc=8 ns=9 q=3: mass 1.092 loc 17.74 mm (20s)
+  budget nc=8 ns=16 q=1: mass 0.692 loc 16.26 mm (16s)
+  budget nc=8 ns=16 q=3: mass 0.799 loc 15.89 mm (16s)
+  budget nc=8 ns=36 q=1: mass 0.506 loc 11.82 mm (16s)
+  budget nc=8 ns=36 q=3: mass 0.555 loc 12.33 mm (20s)
+  budget nc=8 ns=64 q=1: mass 0.379 loc 10.45 mm (16s)
+  budget nc=8 ns=64 q=3: mass 0.401 loc 10.87 mm (18s)
+  budget nc=8 ns=128 q=1: mass 0.310 loc 8.20 mm (17s)
+  budget nc=8 ns=128 q=3: mass 0.332 loc 7.35 mm (20s)
+  budget nc=16 ns=9 q=1: mass 0.983 loc 14.72 mm (18s)
+  budget nc=16 ns=9 q=3: mass 0.917 loc 15.25 mm (17s)
+  budget nc=16 ns=16 q=1: mass 0.545 loc 11.96 mm (15s)
+  budget nc=16 ns=16 q=3: mass 0.523 loc 11.81 mm (16s)
+  budget nc=16 ns=36 q=1: mass 0.395 loc 8.70 mm (15s)
+  budget nc=16 ns=36 q=3: mass 0.342 loc 8.56 mm (16s)
+  budget nc=16 ns=64 q=1: mass 0.333 loc 6.76 mm (15s)
+  budget nc=16 ns=64 q=3: mass 0.245 loc 6.32 mm (17s)
+  budget nc=16 ns=128 q=1: mass 0.228 loc 5.16 mm (16s)
+  budget nc=16 ns=128 q=3: mass 0.171 loc 4.73 mm (18s)
+  budget nc=32 ns=9 q=1: mass 0.468 loc 10.43 mm (15s)
+  budget nc=32 ns=9 q=3: mass 0.350 loc 8.60 mm (17s)
+  budget nc=32 ns=16 q=1: mass 0.346 loc 8.10 mm (15s)
+  budget nc=32 ns=16 q=3: mass 0.251 loc 6.86 mm (16s)
+  budget nc=32 ns=36 q=1: mass 0.231 loc 5.05 mm (15s)
+  budget nc=32 ns=36 q=3: mass 0.148 loc 3.94 mm (16s)
+  budget nc=32 ns=64 q=1: mass 0.205 loc 5.21 mm (15s)
+  budget nc=32 ns=64 q=3: mass 0.105 loc 3.31 mm (15s)
+  budget nc=32 ns=128 q=1: mass 0.155 loc 3.55 mm (16s)
+  budget nc=32 ns=128 q=3: mass 0.073 loc 2.67 mm (17s)
+  budget nc=64 ns=9 q=1: mass 0.214 loc 6.66 mm (12s)
+  budget nc=64 ns=9 q=3: mass 0.180 loc 5.59 mm (13s)
+  budget nc=64 ns=16 q=1: mass 0.191 loc 5.29 mm (12s)
+  budget nc=64 ns=16 q=3: mass 0.140 loc 4.35 mm (13s)
+  budget nc=64 ns=36 q=1: mass 0.147 loc 4.40 mm (13s)
+  budget nc=64 ns=36 q=3: mass 0.100 loc 3.14 mm (14s)
+  budget nc=64 ns=64 q=1: mass 0.125 loc 3.31 mm (13s)
+  budget nc=64 ns=64 q=3: mass 0.069 loc 2.29 mm (15s)
+  budget nc=64 ns=128 q=1: mass 0.103 loc 2.81 mm (15s)
+  budget nc=64 ns=128 q=3: mass 0.051 loc 1.77 mm (17s)
+environment
+  env immobilised vs free single particles (water): svR=[19.11158208  0.49139542], cos=0.2493
+  env immobilised vs 10 mPa s (d_h 200 nm): svR=[48.02874236 11.30714838], cos=0.7809
+  env 1 vs 10 mPa s (d_h 200 nm): svR=[46.99636809 13.8848001 ], cos=0.6167
+  env 1 vs 5 mPa s (d_h 200 nm): svR=[37.19137785 10.56909035], cos=0.7745
+  env 1 vs 2 mPa s (d_h 200 nm): svR=[29.45075397  4.52117241], cos=0.9507
+  env 1 vs 1.5 mPa s (d_h 200 nm): svR=[27.77688463  2.5604015 ], cos=0.9828
+  joint immobilised vs 10 mPa s (d_h 200 nm) sigma_t=1e-12: mass 0.013 beta 0.0019
+  joint immobilised vs 10 mPa s (d_h 200 nm) sigma_t=1e-11: mass 0.070 beta 0.0140
+  joint 1 vs 2 mPa s (d_h 200 nm) sigma_t=1e-12: mass 0.014 beta 0.0023
+  joint 1 vs 2 mPa s (d_h 200 nm) sigma_t=1e-11: mass 0.088 beta 0.0142
+done in 1270s
+exit 0
